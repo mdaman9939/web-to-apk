@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+    ============================================================
+    WEBSITE URL - Change this to wrap a different website
+    ============================================================
+    -->
+    <string name="website_url">https://iptv.studicrm.com/</string>
+</resources>

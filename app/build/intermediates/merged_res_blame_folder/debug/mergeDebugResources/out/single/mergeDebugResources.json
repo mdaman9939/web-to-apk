@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.superaip.webapp-debug-22:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.superaip.webapp-main-24:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.superaip.webapp-debug-22:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.superaip.webapp-main-24:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.superaip.webapp-debug-22:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.superaip.webapp-main-24:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.superaip.webapp-debug-22:/layout_activity_main.xml.flat",
+        "source": "com.superaip.webapp-main-24:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.superaip.webapp-debug-22:/drawable_progress_bar.xml.flat",
+        "source": "com.superaip.webapp-main-24:/drawable/progress_bar.xml"
+    },
+    {
+        "merged": "com.superaip.webapp-debug-22:/xml_network_security_config.xml.flat",
+        "source": "com.superaip.webapp-main-24:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.superaip.webapp-debug-22:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.superaip.webapp-main-24:/drawable/ic_launcher_foreground.xml"
+    }
+]

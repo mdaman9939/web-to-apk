@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color gray_light
+color gray_text
+color primary
+color primary_dark
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable progress_bar
+id errorLayout
+id progressBar
+id retryButton
+id swipeRefresh
+id webView
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string no_internet
+string retry
+string website_url
+style Theme.WebApp
+xml network_security_config
